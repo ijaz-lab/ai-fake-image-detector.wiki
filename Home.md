@@ -1,10 +1,10 @@
 # Fake Receipt Detector - Full AI Application (Python + Streamlit)
 
-## 📌 Funding & Sponsorship Strategy (for GitHub Wiki Reference)
+##  Funding & Sponsorship Strategy (for GitHub Wiki Reference)
 
 This project has commercial potential and can attract seed funding or early-stage sponsorship. Below is a high-level roadmap for raising support, exposure, and capital for scaling.
 
-### 🚀 High-Level Funding Strategy
+###  High-Level Funding Strategy
 
 #### ✅ 1. Validate the Idea
 - Build a working prototype using Streamlit.
@@ -68,14 +68,13 @@ This reference can be added to a **GitHub Wiki** or **README** to help communica
 ---
 
 ## 🔧 Project Structure
-# /fake-image-detector
-# ├── dataset/             # Raw images: real/ and fake/
-# ├── dataset_ela/         # ELA-processed images
-# ├── models/              # Trained model weights
-# ├── src/                 # Python scripts
-# ├── app/                 # Streamlit frontend
-# ├── README.md
-# └── requirements.txt
+### /fake-image-detector
+### ├── dataset/             # Raw images: real/ and fake/
+### ├── dataset_ela/         # ELA-processed images
+### ├── models/              # Trained model weights
+### ├── src/                 # Python scripts
+### ├── app/                 # Streamlit frontend
+### ├── README.md
+### └── requirements.txt
 
-...[rest of the code remains unchanged]...
 
