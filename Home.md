@@ -1,6 +1,6 @@
 # Fake Receipt Detector - Full AI Application (Python + Streamlit)
 
-##  Funding & Sponsorship Strategy (for GitHub Wiki Reference)
+##  Funding & Sponsorship Strategy 
 
 This project has commercial potential and can attract seed funding or early-stage sponsorship. Below is a high-level roadmap for raising support, exposure, and capital for scaling.
 
